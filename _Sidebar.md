@@ -1,1 +1,2 @@
-slider test
+* slider test
+* second slider
